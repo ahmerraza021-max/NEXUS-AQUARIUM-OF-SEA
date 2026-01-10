@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aquarium - Marine Gallery</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    style
+    <link rel="stylesheet" href="gallery.css" />
+  </head>
+ <link
+    rel="icon"
+    type="image/x-icon"
+    href="assets/favicon-removebg-preview.png"
+  />
+  <link
+    rel="icon"
+    type="image/png"
+    sizes="32x32"
+    href="assets/favicon-removebg-preview.png"
+  />
+  <link
+    rel="icon"
+    type="image/png"
+    sizes="16x16"
+    href="assets/favicon-removebg-preview.png"
+  />
+  <link
+    rel="apple-touch-icon"
+    sizes="180x180"
+    href="assets/favicon-removebg-preview.png"
+  />
+  <body>
+    <video autoplay muted loop playsinline class="bg-video">
+      <source src="assets/1010346818-preview.mp4" type="video/mp4" />
+    </video>
+
+    <header class="main-header">
+      <div class="container header-content">
+        <a href="index.html" class="logo-wrapper">
+          <div class="logo-img-box">
+            <img
+              src="assets/nexus-aquarium logo.png"
+              alt="Logo"
+              onerror="this.src='https://cdn-icons-png.flaticon.com/512/2821/2821564.png'"
+            />
+          </div>
+          <div class="logo-text">NEXUS<span>Aquarium OF SEA</span></div>
+        </a>
+
+        <div class="hamburger" id="hamburger-btn">
+          <span></span><span></span><span></span>
+        </div>
+
+        <nav id="nav-menu">
+          <div class="close-btn" id="close-btn">&times;</div>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Animals</a></li>
+            <li><a href="event.html">Events</a></li>
+            <li><a href="ticket.html">Ticket & Prices</a></li>
+            <li><a href="contact.html">Contact-us</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <video autoplay muted loop playsinline class="bg-video">
+      <source src="1010346818-preview.mp4" type="video/mp4" />
+    </video>
+
+    <section class="container gallery">
+      <div class="row g-4">
+        <div class="col-md-4 col-sm-6" onclick="openLightbox(this)">
+          <div class="imag-div">
+            <img
+              src="https://plus.unsplash.com/premium_photo-1661841439995-1706237c83dc?q=80&w=870"
+            />
+            <div class="overlay">Coral Reef</div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6" onclick="openLightbox(this)">
+          <div class="imag-div">
+            <img
+              src="https://earth.org/wp-content/uploads/2022/06/Untitled-1024-%C3%97-683px-17.jpg.webp"
+            />
+            <div class="overlay">Sea Turtle</div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6" onclick="openLightbox(this)">
+          <div class="imag-div">
+            <img
+              src="https://images.unsplash.com/photo-1516408388733-2f8364f2e00b?q=80&w=814"
+            />
+            <div class="overlay">Tropical Fish</div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6" onclick="openLightbox(this)">
+          <div class="imag-div">
+            <img
+              src="https://images.unsplash.com/photo-1560275619-4662e36fa65c?q=80&w=900"
+            />
+            <div class="overlay">Shark Fish</div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6" onclick="openLightbox(this)">
+          <div class="imag-div">
+            <img
+              src="https://images.unsplash.com/photo-1607153333879-c174d265f1d2?q=80&w=871"
+            />
+            <div class="overlay">Dolphin Fish</div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6" onclick="openLightbox(this)">
+          <div class="imag-div">
+            <img
+              src="https://images.unsplash.com/photo-1544552866-49ce864ff896?q=80&w=1470"
+            />
+            <div class="overlay">Whale Fish</div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6" onclick="openLightbox(this)">
+          <div class="imag-div">
+            <img
+              src="https://thumbs.dreamstime.com/b/real-octupus-squid-cuttlefish-octopoda-its-natural-habitat-octupus-open-sea-giant-pacific-octopus-latin-name-309598751.jpg"
+            />
+            <div class="overlay">Octopus</div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6" onclick="openLightbox(this)">
+          <div class="imag-div">
+            <img
+              src="https://cdn.pixabay.com/video/2025/10/20/311056_tiny.jpg"
+            />
+            <div class="overlay">Crab</div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6" onclick="openLightbox(this)">
+          <div class="imag-div">
+            <img
+              src="https://images.stockcake.com/public/2/b/4/2b4f26f4-d3a6-46dd-9cd3-2f0c4bee1dd4_large/seahorse-underwater-grace-stockcake.jpg"
+            />
+            <div class="overlay">Sea Horse</div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6" onclick="openLightbox(this)">
+          <div class="imag-div">
+            <img
+              src="https://www.wildlifetrusts.org/sites/default/files/styles/spotlight_default/public/2018-03/Barrel%20jellyfish%2C%20Portkerrisl%20%C2%A9marknthomasimages.co_.uk_.jpg?h=e082e17c&itok=vHQrMMMa"
+            />
+            <div class="overlay">Barell Jelly fish</div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6" onclick="openLightbox(this)">
+          <div class="imag-div">
+            <img
+              src="https://www.americanoceans.org/wp-content/uploads/2021/03/fullsizeoutput_27c-1024x674.jpeg"
+            />
+            <div class="overlay">Are Eels</div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6" onclick="openLightbox(this)">
+          <div class="imag-div">
+            <img
+              src="https://t3.ftcdn.net/jpg/15/27/91/30/360_F_1527913027_srkcwqIF4KxeIf1fhIpnHca53xdXY7QJ.jpg"
+            />
+            <div class="overlay">Red Shrimp</div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6" onclick="openLightbox(this)">
+          <div class="imag-div">
+            <img
+              src="https://chefsmandala.com/wp-content/uploads/2018/04/Swordfish.jpg"
+            />
+            <div class="overlay">swordfish</div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6" onclick="openLightbox(this)">
+          <div class="imag-div">
+            <img
+              src="https://oceantoursmexico.com/wp-content/uploads/2025/05/Manta-06.jpg"
+            />
+            <div class="overlay">Manta ray</div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6" onclick="openLightbox(this)">
+          <div class="imag-div">
+            <img
+              src="https://media.istockphoto.com/id/1283545304/photo/reticulate-whipray-or-honeycomb-stingray-in-red-sea-marsa-alam-egypt.jpg?s=612x612&w=0&k=20&c=8moeCRphli4k4rWmS11cqgiVoIJofWEWag6zl-CB90w="
+            />
+            <div class="overlay">stingray</div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6" onclick="openLightbox(this)">
+          <div class="imag-div">
+            <img
+              src="https://t4.ftcdn.net/jpg/16/91/53/43/360_F_1691534318_Zcu8FLmW8E2CqSFuR9XOdadzgtQv1NAL.jpg"
+            />
+            <div class="overlay">angler fish</div>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-sm-6" onclick="openLightbox(this)">
+          <div class="imag-div">
+            <img
+              src="https://media.istockphoto.com/id/1152029825/photo/closeup-of-a-tiger-sorubim-tropical-long-whiskered-catfish-from-the-amazon-basin-of-america.jpg?s=612x612&w=0&k=20&c=fbrfUCmLC3k5c1rbBmf8PfhOqdfCNUgVMtWcPMQthzE="
+            />
+            <div class="overlay">cat fish</div>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-sm-6" onclick="openLightbox(this)">
+          <div class="imag-div">
+            <img
+              src="https://www.4ocean.com/cdn/shop/articles/shutterstock_2366063237.jpg?v=1707269281&width=1600"
+            />
+            <div class="overlay">walrus</div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6" onclick="openLightbox(this)">
+          <div class="imag-div">
+            <img
+              src="https://images.stockcake.com/public/8/b/0/8b052e56-fcfd-4103-ad9f-3fc65d15912c_large/lobster-underwater-scene-stockcake.jpg"
+            />
+            <div class="overlay">loobster</div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6" onclick="openLightbox(this)">
+          <div class="imag-div">
+            <img
+              src="https://t3.ftcdn.net/jpg/00/09/23/40/360_F_9234036_1wkiF3HYj3VTxtrGDOD2eRYhvYL8NXuE.jpg"
+            />
+            <div class="overlay">squid</div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6" onclick="openLightbox(this)">
+          <div class="imag-div">
+            <img
+              src="https://images.stockcake.com/public/e/b/9/eb9e66bd-8b94-43f9-b70b-b2532e72202d_large/clownfish-amidst-anemone-stockcake.jpg"
+            />
+            <div class="overlay">clown fish</div>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-sm-6" onclick="openLightbox(this)">
+          <div class="imag-div">
+            <img
+              src="https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_2059,h_1372/c_fill,w_720,ar_3:2,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/mentalfloss/01j42rq3tqq55kvatq80.jpg"
+            />
+            <div class="overlay">cuttle fish</div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6" onclick="openLightbox(this)">
+          <div class="imag-div">
+            <img
+              src="https://i.natgeofe.com/n/5bc331e6-a72a-40c2-8293-7a6eb82207ed/beluga-whale.jpg?wp=1&w=1084.125&h=577.5"
+            />
+            <div class="overlay">belluga whale</div>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-sm-6" onclick="openLightbox(this)">
+          <div class="imag-div">
+            <img
+              src="https://t4.ftcdn.net/jpg/15/23/21/43/360_F_1523214363_2tqzPSeDXVb9T1F7gfnsxerzSwCVJWXS.jpg"
+            />
+            <div class="overlay">narwhal</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="advanced-footer">
+      <div class="container">
+        <div class="footer-glass-card">
+          <div class="row g-4">
+            <div class="col-lg-4">
+              <div class="footer-brand">
+                <div class="logo-box">
+                  <img src="assets/logo.png" alt="Logo" />
+                  <div class="logo-glow-circle"></div>
+                </div>
+                <div class="brand-text ms-3">
+                  <h4 class="mb-0">AQUARIUM</h4>
+                  <span class="text-info">OF SEA CREATURES</span>
+                </div>
+              </div>
+              <p class="mt-3 opacity-75 small">
+                Dedicated to marine conservation and inspiring ocean explorers
+                with the beauty of the deep blue.
+              </p>
+            </div>
+
+            <div class="col-lg-2 col-6">
+              <h6 class="footer-heading">Navigate</h6>
+              <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="ticket.html">Tickets</a></li>
+                <li><a href="event.html">Events</a></li>
+              </ul>
+            </div>
+
+            <div class="col-lg-2 col-6">
+              <h6 class="footer-heading">Explore</h6>
+              <ul class="footer-links">
+                <li><a href="about.html">Marine Life</a></li>
+                <li><a href="contact.html">contact-us</a></li>
+                <li><a href="feedback.html">feedback</a></li>
+              </ul>
+            </div>
+
+            <div class="col-lg-4 text-center text-lg-end">
+              <h6 class="footer-heading">Follow Us</h6>
+              <div class="social-icons-wrap justify-content-lg-end">
+                <a href="https://www.facebook.com/" class="social-item"
+                  ><i class="fab fa-facebook-f"></i
+                ></a>
+                <a href="https://www.instagram.com/" class="social-item"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a href="https://www.youtube.com/" class="social-item"
+                  ><i class="fab fa-youtube"></i
+                ></a>
+                <a href="https://x.com/" class="social-item"
+                  ><i class="fab fa-twitter"></i
+                ></a>
+              </div>
+              <p class="mt-4 small opacity-50">
+                © 2025 AquaRealm. All Rights Reserved.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="modal fade" id="lightboxModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div
+          class="modal-content"
+          style="background: transparent; border: none"
+        >
+          <div class="modal-body p-0 text-center">
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+              style="position: absolute; right: -30px; top: -30px"
+            ></button>
+            <img
+              src=""
+              id="lightboxImg"
+              class="img-fluid"
+              style="border: 3px solid #00bfff; border-radius: 10px"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      const hamburger = document.getElementById("hamburger-btn");
+      const navMenu = document.getElementById("nav-menu");
+      const closeMenu = document.getElementById("close-btn");
+
+      if (hamburger) {
+        hamburger.onclick = () => {
+          navMenu.classList.add("active");
+        };
+      }
+      if (closeMenu) {
+        closeMenu.onclick = () => {
+          navMenu.classList.remove("active");
+        };
+      }
+      function openLightbox(element) {
+        const imgSrc = element.querySelector("img").src;
+        document.getElementById("lightboxImg").src = imgSrc;
+        const myModal = new bootstrap.Modal(
+          document.getElementById("lightboxModal")
+        );
+        myModal.show();
+      }
+      window.onclick = (event) => {
+        if (event.target == navMenu) {
+          navMenu.classList.remove("active");
+        }
+      };
+    </script>
+  </body>
+</html>

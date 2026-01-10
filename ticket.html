@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aquarium Elite | Premium Ticket Center</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="ticket.css" />
+  </head>
+  <body>
+    <header class="main-header shadow-sm">
+      <div class="header-content container">
+        <a href="index.html" class="logo-wrapper">
+          <div class="logo-img-box">
+            <img src="assets/nexus-aquarium logo.png" alt="Aquarium Logo" />
+          </div>
+          <div class="logo-text">NEXUS<span>Aquarium OF SEA</span></div>
+        </a>
+
+        <div class="hamburger" id="hamburger-icon">
+          <span></span><span></span><span></span>
+        </div>
+
+        <nav id="nav-menu">
+          <span class="close-btn" id="close-menu">x</span>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Animals</a></li>
+            <li><a href="event.html">Events</a></li>
+            <li><a href="gallery.html">Marine Gallery</a></li>
+            <li><a href="contact.html">Contact-us</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero-banner">
+      <h1 class="display-4 fw-bold">
+        AQUARIUM <span style="color: var(--neon)"> Entry Tickets</span>
+      </h1>
+      <h2>
+        "Get your tickets now to witness the breathtaking beauty of marine life
+        up close!"
+      </h2>
+    </section>
+
+    <section
+      class="container-fluid px-5"
+      style="margin-top: -30px; padding-bottom: 80px"
+    >
+      <div class="row g-4 justify-content-center">
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="ticket-card" style="border-top: 4px solid var(--basic)">
+            <h4 style="color: var(--basic)">BASIC</h4>
+            <div class="price-tag">$15</div>
+            <ul class="detail-list">
+              <li>
+                <i class="fas fa-check text-secondary"></i> Main Hall Entry
+              </li>
+              <li>
+                <i class="fas fa-check text-secondary"></i> Jellyfish Zone
+              </li>
+              <li><i class="fas fa-check text-secondary"></i> 1 Hour Limit</li>
+              <li class="opacity-50"><i class="fas fa-times"></i> No Tunnel</li>
+            </ul>
+            <button
+              class="btn-next"
+              onclick="openBooking('BASIC')"
+              style="background: var(--basic); color: white"
+            >
+              SELECT
+            </button>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div
+            class="ticket-card"
+            style="border-top: 4px solid var(--standard)"
+          >
+            <h4 style="color: var(--standard)">STANDARD</h4>
+            <div class="price-tag">$28</div>
+            <ul class="detail-list">
+              <li><i class="fas fa-check text-purple"></i> Shark Tunnel</li>
+              <li>
+                <i class="fas fa-check text-purple"></i> Ocean Tank Access
+              </li>
+              <li><i class="fas fa-check text-purple"></i> Mermaid Show</li>
+              <li><i class="fas fa-check text-purple"></i> Touch Pools</li>
+            </ul>
+            <button
+              class="btn-next"
+              onclick="openBooking('STANDARD')"
+              style="background: var(--standard); color: white"
+            >
+              SELECT
+            </button>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="ticket-card" style="border-top: 4px solid var(--family)">
+            <h4 style="color: var(--family)">FAMILY PACK</h4>
+            <div class="price-tag">$85</div>
+            <ul class="detail-list">
+              <li><i class="fas fa-users"></i> 2 Adults + 2 Kids</li>
+              <li><i class="fas fa-camera"></i> 4x Souvenir Photos</li>
+              <li><i class="fas fa-utensils"></i> Free Kid's Snacks</li>
+              <li><i class="fas fa-bolt"></i> Priority Entry</li>
+            </ul>
+            <button
+              class="btn-next"
+              onclick="openBooking('FAMILY')"
+              style="background: var(--family); color: white"
+            >
+              SELECT
+            </button>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="ticket-card" style="border: 2px solid var(--neon)">
+            <h4 style="color: var(--neon)">ELITE VIP</h4>
+            <div class="price-tag">$45</div>
+            <ul class="detail-list">
+              <li><i class="fas fa-crown"></i> Fast Pass Entrance</li>
+              <li><i class="fas fa-vr-cardboard"></i> Unlimited VR</li>
+              <li><i class="fas fa-couch"></i> VIP Lounge</li>
+              <li><i class="fas fa-fish"></i> Shark Feeding</li>
+            </ul>
+            <button class="btn-next" onclick="openBooking('PREMIUM')">
+              SELECT
+            </button>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div
+            class="ticket-card"
+            style="border-top: 4px solid var(--premium-red)"
+          >
+            <h4 style="color: var(--premium-red)">PREMIUM</h4>
+            <div class="price-tag">$60</div>
+            <ul class="detail-list">
+              <li><i class="fas fa-gem"></i> Full Day Access</li>
+              <li><i class="fas fa-water"></i> Underwater Dining</li>
+              <li><i class="fas fa-gift"></i> Exclusive Gift Box</li>
+              <li><i class="fas fa-video"></i> 360 Movie Access</li>
+            </ul>
+            <button
+              class="btn-next"
+              onclick="openBooking('ULTRA')"
+              style="background: var(--premium-red); color: white"
+            >
+              SELECT
+            </button>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="ticket-card" style="border-top: 4px solid var(--gold)">
+            <h4 style="color: var(--gold)">PARKING</h4>
+            <div class="price-tag">$12</div>
+            <ul class="detail-list">
+              <li><i class="fas fa-car"></i> Indoor Secured Slot</li>
+              <li><i class="fas fa-key"></i> Valet Service</li>
+              <li><i class="fas fa-shield-alt"></i> CCTV Monitoring</li>
+              <li><i class="fas fa-walking"></i> Near Entrance</li>
+            </ul>
+            <button
+              class="btn-next"
+              onclick="openBooking('PARKING')"
+              style="background: var(--gold); color: black"
+            >
+              SELECT
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div
+      class="modal fade"
+      id="bookingModal"
+      data-bs-backdrop="static"
+      tabindex="-1"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content p-4">
+          <div class="text-end">
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="step-indicator d-flex justify-content-between mb-5 px-3">
+            <div class="step active w-25" id="st1"><span>Profile</span></div>
+            <div class="step w-25" id="st2"><span>Options</span></div>
+            <div class="step w-25" id="st3"><span>Payment</span></div>
+          </div>
+
+          <div id="step1" class="form-step">
+            <h3 class="text-center mb-4">Visitor Profile</h3>
+            <input
+              type="text"
+              id="fName"
+              class="form-control mb-2"
+              placeholder="Enter First Name"
+              oninput="onlyLetters(this)"
+            />
+
+            <input
+              type="text"
+              id="lName"
+              class="form-control mb-2"
+              placeholder="Enter Last Name"
+              oninput="onlyLetters(this)"
+            />
+
+            <input
+              type="text"
+              id="email"
+              class="form-control mb-2"
+              placeholder="Enter Email Address"
+              oninput="emailOnly(this)"
+            />
+
+            <input
+              type="tel"
+              id="phone"
+              class="form-control mb-2"
+              placeholder="Enter Phone Number"
+              oninput="onlyNumbers(this)"
+            />
+
+            <input
+              type="text"
+              id="cnic"
+              class="form-control mb-2"
+              placeholder="Enter CNIC (Numbers Only)"
+              oninput="onlyNumbers(this)"
+            />
+
+            <button class="btn-next mt-3" onclick="goToStep(2)">
+              NEXT STEP
+            </button>
+          </div>
+
+          <div id="step2" class="form-step d-none">
+            <h3 class="text-center mb-4">Visit Options</h3>
+            <select
+              id="packageSelect"
+              class="form-select"
+              onchange="updateCalculations()"
+            >
+              <option value="BASIC">Basic Entry ($15)</option>
+              <option value="STANDARD">Standard Pass ($28)</option>
+              <option value="FAMILY">Family Bundle ($85)</option>
+              <option value="PREMIUM">Elite VIP Pass ($45)</option>
+              <option value="ULTRA">Premium Ultra ($60)</option>
+              <option value="PARKING">Parking Only ($12)</option>
+            </select>
+
+            <div
+              class="qty-box d-flex justify-content-between align-items-center mt-3"
+            >
+              <span>Adults</span>
+              <div class="d-flex gap-2">
+                <button
+                  class="btn btn-outline-info btn-sm"
+                  onclick="changeQty('adult', -1)"
+                >
+                  -
+                </button>
+                <span id="adultVal">1</span>
+                <button
+                  class="btn btn-outline-info btn-sm"
+                  onclick="changeQty('adult', 1)"
+                >
+                  +
+                </button>
+              </div>
+            </div>
+            <div
+              class="qty-box d-flex justify-content-between align-items-center"
+            >
+              <span>Children</span>
+              <div class="d-flex gap-2">
+                <button
+                  class="btn btn-outline-info btn-sm"
+                  onclick="changeQty('child', -1)"
+                >
+                  -
+                </button>
+                <span id="childVal">0</span>
+                <button
+                  class="btn btn-outline-info btn-sm"
+                  onclick="changeQty('child', 1)"
+                >
+                  +
+                </button>
+              </div>
+            </div>
+            <div class="form-check form-switch mb-3">
+              <input
+                class="form-check-input"
+                type="checkbox"
+                id="parkingCheck"
+                onchange="updateCalculations()"
+              />
+              <label>Add Parking (+$12)</label>
+            </div>
+
+            <h2 class="text-center my-4" style="color: var(--neon)">
+              Total: <span id="finalTotal">$0</span>
+            </h2>
+            <div class="d-flex gap-2">
+              <button
+                class="btn btn-outline-secondary w-50 py-3 text-white"
+                onclick="goToStep(1)"
+              >
+                BACK
+              </button>
+              <button class="btn-next w-50" onclick="goToStep(3)">
+                PAYMENT
+              </button>
+            </div>
+          </div>
+
+          <div id="step3" class="form-step d-none">
+            <h3 class="text-center mb-4">Secure Payment</h3>
+
+            <div class="text-center">
+              <img
+                id="payQR"
+                src=""
+                style="
+                  width: 140px;
+                  border: 5px solid white;
+                  border-radius: 10px;
+                "
+                class="mb-2"
+              />
+              <p class="small opacity-75">Scan for Mobile Pay</p>
+            </div>
+
+            <div class="separator">OR USE CARD</div>
+
+            <input
+              type="text"
+              class="form-control mb-2"
+              placeholder="Card Number"
+              oninput="onlyNumbers(this)"
+              maxlength="16"
+              inputmode="numeric"
+            />
+
+            <div class="row g-2 mb-3">
+              <div class="col-6">
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="MMYY"
+                  oninput="onlyNumbers(this)"
+                  maxlength="4"
+                  inputmode="numeric"
+                />
+              </div>
+
+              <div class="col-6">
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="CVV"
+                  oninput="onlyNumbers(this)"
+                  maxlength="4"
+                  inputmode="numeric"
+                />
+              </div>
+            </div>
+
+            <button class="btn-next" onclick="finishBooking()">
+              FINISH BOOKING
+            </button>
+          </div>
+
+          <div id="successStep" class="form-step d-none text-center">
+            <i class="fas fa-check-circle fa-4x text-success mb-3"></i>
+            <h2>BOOKING DONE!</h2>
+            <div id="receipt-capture" class="text-start mt-4">
+              <h5 class="text-center fw-bold border-bottom pb-2">
+                AQUARIUM TICKET
+              </h5>
+              <p><strong>Name:</strong> <span id="recName"></span></p>
+              <p><strong>Plan:</strong> <span id="recPack"></span></p>
+              <p>
+                <strong>Guests:</strong> <span id="recAdults"></span>A,
+                <span id="recKids"></span>C
+              </p>
+              <h4 class="text-center mt-2">
+                Total: <span id="recTotal"></span>
+              </h4>
+            </div>
+            <button
+              class="btn btn-primary mt-4 w-100 py-3"
+              onclick="window.print()"
+            >
+              DOWNLOAD RECEIPT
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="advanced-footer">
+      <div class="container">
+        <div class="footer-glass-card">
+          <div class="row g-4">
+            <div class="col-lg-4">
+              <div class="footer-brand">
+                <div class="logo-box">
+                  <img src="assets/logo.png" alt="Logo" />
+                  <div class="logo-glow-circle"></div>
+                </div>
+                <div class="brand-text ms-3">
+                  <h4 class="mb-0">AQUARIUM</h4>
+                  <span class="text-info">OF SEA CREATURES</span>
+                </div>
+              </div>
+              <p class="mt-3 opacity-75 small">
+                Dedicated to marine conservation and inspiring ocean explorers
+                with the beauty of the deep blue.
+              </p>
+            </div>
+
+            <div class="col-lg-2 col-6">
+              <h6 class="footer-heading">Navigate</h6>
+              <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="ticket.html">Tickets</a></li>
+                <li><a href="event.html">Events</a></li>
+              </ul>
+            </div>
+
+            <div class="col-lg-2 col-6">
+              <h6 class="footer-heading">Explore</h6>
+              <ul class="footer-links">
+                <li><a href="about.html">Marine Life</a></li>
+                <li><a href="contact.html">contact-us</a></li>
+                <li><a href="feedback.html">feedback</a></li>
+              </ul>
+            </div>
+
+            <div class="col-lg-4 text-center text-lg-end">
+              <h6 class="footer-heading">Follow Us</h6>
+              <div class="social-icons-wrap justify-content-lg-end">
+                <a href="https://www.facebook.com/" class="social-item"
+                  ><i class="fab fa-facebook-f"></i
+                ></a>
+                <a href="https://www.instagram.com/" class="social-item"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a href="https://www.youtube.com/" class="social-item"
+                  ><i class="fab fa-youtube"></i
+                ></a>
+                <a href="https://x.com/" class="social-item"
+                  ><i class="fab fa-twitter"></i
+                ></a>
+              </div>
+              <p class="mt-4 small opacity-50">
+                © 2025 AquaRealm. All Rights Reserved.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      let config = { adult: 1, child: 0, total: 0 };
+
+      const rates = {
+        BASIC: 15,
+        STANDARD: 28,
+        FAMILY: 85,
+        PREMIUM: 45,
+        ULTRA: 60,
+        PARKING: 12,
+      };
+
+      const modal = new bootstrap.Modal(
+        document.getElementById("bookingModal")
+      );
+
+      function emailOnly(el) {
+        el.value = el.value.replace(/[^a-zA-Z@._]/g, "");
+      }
+
+      function onlyNumbers(el) {
+        el.value = el.value.replace(/[^0-9]/g, "");
+      }
+
+      function openBooking(pkg) {
+        document.getElementById("packageSelect").value = pkg;
+        document.getElementById("parkingCheck").checked = pkg === "PARKING";
+        updateCalculations();
+        goToStep(1);
+        modal.show();
+      }
+
+      function changeQty(type, val) {
+        if (type === "adult") config.adult = Math.max(1, config.adult + val);
+        else config.child = Math.max(0, config.child + val);
+
+        document.getElementById("adultVal").innerText = config.adult;
+        document.getElementById("childVal").innerText = config.child;
+
+        updateCalculations();
+      }
+
+      function updateCalculations() {
+        let pkg = document.getElementById("packageSelect").value;
+        let base = rates[pkg];
+        let park = document.getElementById("parkingCheck").checked ? 12 : 0;
+
+        let total =
+          pkg === "FAMILY" || pkg === "PARKING"
+            ? base
+            : config.adult * base + config.child * (base * 0.5);
+
+        config.total = total + park;
+        document.getElementById("finalTotal").innerText = "$" + config.total;
+      }
+
+      function goToStep(s) {
+        if (s === 2) {
+          const fName = document.getElementById("fName").value.trim();
+          const lName = document.getElementById("lName").value.trim();
+          const email = document.getElementById("email").value.trim();
+          const phone = document.getElementById("phone").value.trim();
+          const cnic = document.getElementById("cnic").value.trim();
+
+          if (!fName || !lName || !email || !phone || !cnic) {
+            alert(
+              "Opps! Please fill out all the profile fields before proceeding."
+            );
+            return;
+          }
+
+          if (!/^\d+$/.test(phone)) {
+            alert("Phone number must contain only numbers.");
+            return;
+          }
+
+          if (!/^\d+$/.test(cnic)) {
+            alert("CNIC must contain only numbers.");
+            return;
+          }
+        }
+
+        document
+          .querySelectorAll(".form-step")
+          .forEach((d) => d.classList.add("d-none"));
+
+        document.getElementById("step" + s).classList.remove("d-none");
+
+        document
+          .querySelectorAll(".step")
+          .forEach((st, i) => st.classList.toggle("active", i + 1 <= s));
+
+        if (s === 3) {
+          document.getElementById(
+            "payQR"
+          ).src = `https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=PAY_AQ_${config.total}`;
+        }
+      }
+
+      function finishBooking() {
+        document.getElementById("recName").innerText =
+          document.getElementById("fName").value +
+          " " +
+          document.getElementById("lName").value;
+
+        document.getElementById("recPack").innerText =
+          document.getElementById("packageSelect").value;
+
+        document.getElementById("recAdults").innerText = config.adult;
+        document.getElementById("recKids").innerText = config.child;
+        document.getElementById("recTotal").innerText = "$" + config.total;
+
+        document
+          .querySelectorAll(".form-step")
+          .forEach((d) => d.classList.add("d-none"));
+
+        document.getElementById("successStep").classList.remove("d-none");
+      }
+
+      function downloadReceipt() {
+        const receipt = `
+NEXUS AQUARIUM - BOOKING RECEIPT
+
+Name: ${document.getElementById("recName").innerText}
+Package: ${document.getElementById("recPack").innerText}
+Adults: ${document.getElementById("recAdults").innerText}
+Children: ${document.getElementById("recKids").innerText}
+Total Paid: ${document.getElementById("recTotal").innerText}
+
+Thank you for visiting Nexus Aquarium!
+`;
+
+        const blob = new Blob([receipt], { type: "text/plain" });
+        const link = document.createElement("a");
+        link.href = URL.createObjectURL(blob);
+        link.download = "Nexus_Aquarium_Receipt.txt";
+        link.click();
+      }
+
+      const hamburger = document.getElementById("hamburger-icon");
+      const navMenu = document.getElementById("nav-menu");
+      const closeMenu = document.getElementById("close-menu");
+
+      hamburger.onclick = () => navMenu.classList.add("active");
+      closeMenu.onclick = () => navMenu.classList.remove("active");
+
+      document.addEventListener("click", (e) => {
+        if (!navMenu.contains(e.target) && !hamburger.contains(e.target)) {
+          navMenu.classList.remove("active");
+        }
+      });
+    </script>
+  </body>
+</html>
